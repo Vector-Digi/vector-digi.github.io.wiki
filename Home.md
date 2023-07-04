@@ -1,4 +1,4 @@
-欢迎来到网站帮助文档  
+&emsp;&emsp;欢迎来到网站帮助文档。  
 &emsp;&emsp;在正式开始管理网站之前，默认网站运维人员已最低程度地掌握以下内容：  
 * 常用的Linux shell指令(这会比在windows下轻松和易于排障)  
 * [Git使用方法](https://git-scm.com/book/zh/)  
